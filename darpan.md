@@ -1,32 +1,26 @@
-# Discover Professional Beauty, Hair & Grooming Services at Darpan Unisex Salon & Academy, Azamgarh
+**Darpan Unisex Salon & Academy – Professional Beauty, Hair & Grooming Studio in Azamgarh**
 
-Looking for professional hair styling, beauty treatments, bridal makeup, or career-oriented beauty training in Azamgarh?
+Darpan Unisex Salon & Academy is a professional beauty, hair styling, grooming, and cosmetology training destination located in Raidopur, Azamgarh, Uttar Pradesh.
 
-**Darpan Unisex Salon & Academy** brings professional salon services and beauty education together under one roof.
+We offer a comprehensive range of services for men and women, including professional haircuts, hair styling, hair colouring, keratin treatments, hair spa, non-surgical hair replacement, bridal makeup, HD makeup, facials, skincare, waxing, and personalized beauty treatments.
 
-From personalized haircuts and modern hair transformations to bridal makeup, skincare, hair replacement, and professional grooming, our team focuses on helping clients look confident and feel their best.
+Alongside our salon services, Darpan Academy provides professional training in makeup artistry, hair cutting, barbering, beautician courses, skincare, and master cosmetology. Our practical learning approach helps aspiring beauty professionals develop industry-ready skills.
 
-We also offer professional training opportunities for aspiring makeup artists, hairstylists, beauticians, and cosmetology professionals.
+Our focus is on professional service, personalized consultations, quality products, hygiene, and customer satisfaction.
 
-### Explore Our Services & Academy
+**Our Services:**
+- Unisex Haircut & Hair Styling
+- Bridal & HD Makeup
+- Hair Patch & Hair Replacement
+- Hair Spa, Keratin & Hair Treatments
+- Facial & Skin Care
+- Men's Grooming & Beard Styling
+- Professional Beauty & Hair Academy Courses
 
-- Official Website: https://darpanunisexsalon.in/
-- Complete Salon Services & Price List: https://darpanunisexsalon.in/all_services
-- Hair & Beauty Academy: https://darpanunisexsalon.in/service
-- Professional Makeup Training: https://darpanunisexsalon.in/makeup_service
-- Beautician & Skin Care Courses: https://darpanunisexsalon.in/beauty
-- Hair Cutting & Barber Training: https://darpanunisexsalon.in/hair_cutting_course
-- Master Cosmetology Diploma: https://darpanunisexsalon.in/masters_course
-- About Darpan: https://darpanunisexsalon.in/about_us
-- Beauty, Hair & Grooming Blog: https://darpanunisexsalon.in/blog
-
-### Visit Us
-
-Darpan Unisex Salon & Academy  
-1st Floor, Maa Shanti Complex, Near Durga Temple, Raidopur Colony, Azamgarh, Uttar Pradesh – 276001.
-
-**Phone:** +91 7233067266
+**Location:** 1st Floor, Maa Shanti Complex, Near Durga Temple, Raidopur Colony, Azamgarh, Uttar Pradesh – 276001.
 
 **Website:** https://darpanunisexsalon.in/
 
-Explore our services, discover professional beauty education, and take the next step towards your personal style and professional goals.
+**Contact:** +91 7233067266
+
+**Email:** darpanunisexsalonacademy@gmail.com
